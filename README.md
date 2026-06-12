@@ -5,8 +5,6 @@ Built with C#, MySQL, and PDF/barcode libraries.
 
 ## Features and Functionalities
 
-## Features and Functionalities
-
 ### 1. User Authentication
 - Secure login with username and password
 - Role-based access control
